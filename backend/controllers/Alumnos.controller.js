@@ -1,8 +1,8 @@
-import { Tabla } from "../models/alumnos.model.js";
-Tabla.create(
+import { Tabla } from "../controllers/alumnos.model.js"
+ Tabla create(
     
-{
-  alumno: "Martha Elena Perez Vargas",
+
+  alumno: "Martha Elena Perez Vargas"
   matricula: "2025001",
   grado: "2B",
   asistencia: 95,
@@ -10,7 +10,7 @@ Tabla.create(
   calificacion_materia: 10
 },
 {
-  alumno: "Juan Lopez Garcia",
+  alumno: "Juan Lopez Garcia"
   matricula: "2025002",
   grado: "2B",
   asistencia: 88,
@@ -18,7 +18,7 @@ Tabla.create(
   calificacion_materia: 9
 },
 {
-  alumno: "Ana Martinez Ruiz",
+  alumno: "Ana Martinez Ruiz"
   matricula: "2025003",
   grado: "2B",
   asistencia: 98,
@@ -26,7 +26,7 @@ Tabla.create(
   calificacion_materia: 10
 },
 {
-  alumno: "Carlos Hernandez Soto",
+  alumno: "Carlos Hernandez Soto"
   matricula: "2025004",
   grado: "2B",
   asistencia: 85,
@@ -34,7 +34,7 @@ Tabla.create(
   calificacion_materia: 8
 },
 {
-  alumno: "Sofia Ramirez Luna",
+  alumno: "Sofia Ramirez Luna"
   matricula: "2025005",
   grado: "2B",
   asistencia: 97,
@@ -42,7 +42,7 @@ Tabla.create(
   calificacion_materia: 10
 },
 {
-  alumno: "Luis Torres Medina",
+  alumno: "Luis Torres Medina"
   matricula: "2025006",
   grado: "2B",
   asistencia: 80,
@@ -50,7 +50,7 @@ Tabla.create(
   calificacion_materia: 8
 },
 {
-  alumno: "Valeria Jimenez Cruz",
+  alumno: "Valeria Jimenez Cruz"
   matricula: "2025007",
   grado: "2B",
   asistencia: 92,
@@ -58,7 +58,7 @@ Tabla.create(
   calificacion_materia: 9
 },
 {
-  alumno: "Diego Martinez Perez",
+  alumno: "Diego Martinez Perez"
   matricula: "2025008",
   grado: "2B",
   asistencia: 78,
@@ -66,7 +66,7 @@ Tabla.create(
   calificacion_materia: 7
 },
 {
-  alumno: "Fernanda Lopez Silva",
+  alumno: "Fernanda Lopez Silva"
   matricula: "2025009",
   grado: "2B",
   asistencia: 96,
@@ -74,14 +74,14 @@ Tabla.create(
   calificacion_materia: 10
 },
 {
-  alumno: "Miguel Angel Vargas",
+  alumno: "Miguel Angel Vargas"
   matricula: "2025010",
   grado: "2B",
   asistencia: 89,
   promedio: 8.7,
   calificacion_materia: 9
 
-    }
+    
 )
-export const test = () => console.log("Llamando el controlador en app")
+export const test  => console.log("Llamando el controlador en app")
 
